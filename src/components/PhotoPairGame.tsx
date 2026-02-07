@@ -6,24 +6,24 @@ import { useState, useEffect } from "react";
 
 // 18 images
 const images = [
-  "/game-photos/1.avif",
-  "/game-photos/2.avif",
-  "/game-photos/3.avif",
-  "/game-photos/4.avif",
-  "/game-photos/5.avif",
-  "/game-photos/6.avif",
-  "/game-photos/7.avif",
-  "/game-photos/8.avif",
-  "/game-photos/9.avif",
-  "/game-photos/10.avif",
-  "/game-photos/11.avif",
-  "/game-photos/12.avif",
-  "/game-photos/13.avif",
-  "/game-photos/14.avif",
-  "/game-photos/15.avif",
-  "/game-photos/16.avif",
-  "/game-photos/17.avif",
-  "/game-photos/18.avif",
+  "/game-photos/1.png",
+  "/game-photos/2.png",
+  "/game-photos/3.png",
+  "/game-photos/4.png",
+  "/game-photos/5.png",
+  "/game-photos/6.png",
+  "/game-photos/7.png",
+  "/game-photos/8.png",
+  "/game-photos/9.png",
+  "/game-photos/10.png",
+  "/game-photos/11.png",
+  "/game-photos/12.png",
+  "/game-photos/13.png",
+  "/game-photos/14.png",
+  "/game-photos/15.png",
+  "/game-photos/16.png",
+  "/game-photos/17.png",
+  "/game-photos/18.png",
 ];
 
 // Create 18 pairs of images (36 images in total)
@@ -97,9 +97,9 @@ export default function PhotoPairGame({
             key={i}
             src={image}
             alt={`Image ${i + 1}`}
-            fill
-            className="object-cover"
-            priority
+            width={512}
+            height={512}
+            unoptimized
           />
         ))}
       </div>
